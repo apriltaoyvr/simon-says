@@ -4,18 +4,18 @@
 
 An Arduino Uno project for playing Simon Says by April Tao and Matthias Kriman Ferrari for COMP 120. Simon Says is a memory game where a player must remember a sequence of sounds/lights and repeat them using the buttons. 
 
-[Simulation and diagram available on Tinkercad](https://www.tinkercad.com/things/22nnSEWxIXm-simon-says).
+[Simulation and diagram available on Tinkercad](https://www.tinkercad.com/things/22nnSEWxIXm-simon-says?sharecode=raNBLVChGsfpkR-n2XPp6DCQwg3ojM5LPtB8Fm5UVEY)
 
 ## Game Instructions
 
-- The green LED (left) and red LED (right) will light up in a randomized sequence.
+- The green LED (left) and red LED (right) will light up in a randomized sequence
 - The length of the sequence is the same as the current level
   - The game starts at 1
 - The player is then expected to repeat the same sequence using the left and right buttons
   - The player wins a round when they repeat the exact displayed sequence
-    - The next round will have the same sequence with one more thing to remember at the end.
-- If a player enters an incorrect press for the sequence, the game will restart from a single item in the sequence.
-- If a player does not press the next correct part of the sequence within 3 seconds, the game will end.
+    - The next round will have the same sequence with one more thing to remember at the end
+- If a player enters an incorrect press for the sequence, the game will restart from a single item in the sequence
+- If a player does not press the next correct part of the sequence within 3 seconds, the game will end
 - The player wins the game upon reaching the 20th level
   - After that, the game will restart from the first level
 
