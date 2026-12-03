@@ -2,7 +2,7 @@
 
 ## Overview
 
-An Arduino Uno project for playing Simon Says by April Tao and Matthias Kriman Ferrari for COMP 120. Simon Says is a memory game where a player must remember a sequence of sounds/lights and repeat them using the buttons. 
+An Arduino Uno project for playing Simon Says by April Tao and Matthias Kriman Ferrari for COMP 120. Simon Says is a memory game where a player must remember a sequence of sounds/lights and repeat them using the buttons.
 
 [Simulation and diagram available on Tinkercad](https://www.tinkercad.com/things/22nnSEWxIXm-simon-says?sharecode=raNBLVChGsfpkR-n2XPp6DCQwg3ojM5LPtB8Fm5UVEY)
 
@@ -21,29 +21,38 @@ An Arduino Uno project for playing Simon Says by April Tao and Matthias Kriman F
 
 ## Hardware
 
-![Circuit diagram of project](https://github.com/apriltaoyvr/comp-120/blob/main/project2/diagram.png)
+![Circuit diagram of project](https://github.com/apriltaoyvr/simon-says/blob/main/diagram.png)
 
-Arduino Uno, 2 LEDS (Green, Red), 2 push buttons, and a Piezo speaker.
+| Name           | Quantity | Component        |
+| -------------- | -------- | ---------------- |
+| U2             | 1        | Arduino Uno R3   |
+| 1              | 1        | Breadboard Small |
+| SBUT_L, SBUT_R | 2        | Pushbutton       |
+| PIEZO1         | 1        | Piezo            |
+| R1, R2, R3, R4 | 4        | 1 kΩ Resistor    |
+| D1             | 1        | Green LED        |
+| D2             | 1        | Red LED          |
 
 ### Power
 
 - **5V pin** (red wire) connects to left **+ rail** of the breadboard.
 - **GND** (black wire) connects to the left **−rail**
 - Two jumpers across the top carry the 5V and GND over to the right-hand power rails
+- Piezo speaker has a **GND** connection to the right-hand **− rail** not visible in the TinkerCAD diagram
 
 ## Outputs
 
-| Component | Arduino pin (wire color)
-|---|---|
-| Green LED | **Pin 13** (orange) 
-| Red LED | **Pin 12** (orange) 
-| Piezo buzzer | **Pin 6** (purple)
+| Component    | Arduino pin (wire color) |
+| ------------ | ------------------------ |
+| Green LED    | **Pin 13** (orange)      |
+| Red LED      | **Pin 12** (orange)      |
+| Piezo buzzer | **Pin 6** (purple)       |
 
 ## Inputs
 
-| Component | Arduino pin (wire color) |
-|---|---|
-| Left push button | **Pin 2** (blue) 
-| Right push button | **Pin 4** (blue)
+| Component         | Arduino pin (wire color) |
+| ----------------- | ------------------------ |
+| Left push button  | **Pin 2** (blue)         |
+| Right push button | **Pin 4** (blue)         |
 
 Pull-down arrangement
